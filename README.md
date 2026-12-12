@@ -18,8 +18,17 @@ sudo pacman -Sy --noconfirm make arm-none-eabi-gcc arm-none-eabi-binutils arm-no
 ## Optional
 + arm-none-eabi-gdb (recommended)
 + clang
++ bear
 
-clang was used for LSP functionality in my Neovim environment. If this isn't in yours, remove `compile_commands.json` and `.clangd`.
+clang and bear are used for LSP functionality in my Neovim environment. 
+
+to generate a compile_commands.json
+
+```bash
+bear -- make clean all
+```
+
+If you don't need this, go ahead and remove the `.clangd` file.
 
 # Compilation
 
